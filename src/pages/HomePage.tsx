@@ -56,21 +56,23 @@ const HomePage: React.FC = () => {
             Ready to Transform Your Farm?
           </h2>
           <p style={{ opacity: 0.85, marginBottom: '28px', lineHeight: 1.7, fontSize: '1.05rem' }}>
-            Get certified seeds, healthy seedlings, and expert agronomic advice — all from one trusted partner.
+            Get certified seeds, healthy seedlings, and expert agronomic advice — all from one
+            trusted partner.
           </p>
           <div style={{ display: 'flex', gap: '14px', justifyContent: 'center', flexWrap: 'wrap' }}>
+            {/* Primary CTA — gold button stands out on dark green */}
             <Button variant="gold" href="/products">
               Browse Products
             </Button>
+
+            {/* Secondary CTA — outline with white text for dark background */}
             <Button
               variant="gold"
               href="/contact"
-              style={
-                {
-                  color: '#FFF',
-                  borderColor: 'rgba(255,255,255,0.5)',
-                } as React.CSSProperties
-              }
+              style={{
+                color: '#FFFFFF',
+                borderColor: 'rgba(255, 255, 255, 0.5)',
+              }}
             >
               Contact Us
             </Button>

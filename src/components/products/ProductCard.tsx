@@ -6,10 +6,9 @@ import Button from '../ui/Button';
 
 interface ProductCardProps {
   product: Product;
-  featured?: boolean;
 }
 
-const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false }) => {
+const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
   const cardStyle: React.CSSProperties = {
     background: 'var(--white)',
     borderRadius: 'var(--radius)',

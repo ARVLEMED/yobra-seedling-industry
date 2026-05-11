@@ -81,7 +81,7 @@ const TrustPillars: React.FC = () => {
         />
       </div>
       <div style={gridStyle}>
-        {pillars.map((pillar, i) => (
+        {pillars.map((pillar) => (
           <div
             key={pillar.title}
             style={cardStyle}

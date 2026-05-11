@@ -1,5 +1,5 @@
 import React from 'react';
-import { Search, Sprout, ShieldCheck, Users } from 'lucide-react';
+import { Search, Sprout, ShieldCheck } from 'lucide-react';
 import Button from '../ui/Button';
 
 const HeroSection: React.FC = () => {

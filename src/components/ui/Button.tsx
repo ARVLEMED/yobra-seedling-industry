@@ -10,6 +10,7 @@ interface ButtonProps {
   icon?: React.ReactNode;
   className?: string;
   disabled?: boolean;
+  style?: React.CSSProperties; // ← ADD THIS LINE
 }
 
 const Button: React.FC<ButtonProps> = ({
@@ -22,6 +23,7 @@ const Button: React.FC<ButtonProps> = ({
   icon,
   className = '',
   disabled = false,
+  style: externalStyle, // ← RENAME TO AVOID CONFLICT
 }) => {
   const baseStyles: React.CSSProperties = {
     display: 'inline-flex',
@@ -62,10 +64,12 @@ const Button: React.FC<ButtonProps> = ({
     },
   };
 
+  // Merge all styles: base → size → variant → external
   const combinedStyle: React.CSSProperties = {
     ...baseStyles,
     ...sizeStyles[size],
     ...variantStyles[variant],
+    ...externalStyle, // ← APPLY EXTERNAL STYLES LAST
   };
 
   if (href) {
