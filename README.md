@@ -6,8 +6,6 @@ A modern, responsive agricultural website built with **React**, **TypeScript**, 
 
 ## 📸 Screenshots
 
-> *Add screenshots of your running app here after deployment*
-
 | Homepage | Products | Knowledge Hub |
 |----------|----------|---------------|
 | ![Home](src/assets/images/home.png) | ![Products](src/assets/images/product.png) | ![Knowledge](src/assets/images/knowledgehub.png) |
