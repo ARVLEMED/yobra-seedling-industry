@@ -10,7 +10,7 @@ A modern, responsive agricultural website built with **React**, **TypeScript**, 
 
 | Homepage | Products | Knowledge Hub |
 |----------|----------|---------------|
-| ![Home](screenshots/home.png) | ![Products](screenshots/products.png) | ![Knowledge](screenshots/knowledge.png) |
+| ![Home](src/assets/images/home.png) | ![Products](src/assets/images/product.png) | ![Knowledge](src/assets/images/knowledgehub.png) |
 
 ---
 
@@ -18,7 +18,7 @@ A modern, responsive agricultural website built with **React**, **TypeScript**, 
 
 > *Add your deployed URL here once hosted (e.g., Netlify, Vercel, or GitHub Pages)*
 
-**[View Live Demo →](https://yobra-seedling.netlify.app)**
+**[View Live Demo →](https://yobraseedlingindustry.netlify.app/)**
 
 ---
 
@@ -128,4 +128,3 @@ To become a trusted leader in sustainable agriculture and seedling production by
 
 ---
 
-## 📁 Project Structure
