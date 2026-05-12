@@ -14,8 +14,6 @@ A modern, responsive agricultural website built with **React**, **TypeScript**, 
 
 ## 🚀 Live Demo
 
-> *Add your deployed URL here once hosted (e.g., Netlify, Vercel, or GitHub Pages)*
-
 **[View Live Demo →](https://yobraseedlingindustry.netlify.app/)**
 
 ---
